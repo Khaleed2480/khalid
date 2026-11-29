@@ -22,7 +22,7 @@ export default function Projects({ env, scrollToY }) {
   const [openId, setOpenId] = useState(null);
 
   const n = projects.length;
-  const pinned = !env.mobile && !env.reduced;
+  const pinned = !env.compact && !env.reduced;
 
   /* ---------- Section opener reveal ---------- */
   useEffect(() => {

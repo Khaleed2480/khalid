@@ -9,18 +9,27 @@ function detectWebGL() {
   }
 }
 
+const size = () => ({
+  mobile: window.innerWidth < 768,
+  compact: window.innerWidth < 1024 || window.innerHeight < 560,
+});
+
 export function useEnv() {
   const [env, setEnv] = useState(() => ({
     reduced: window.matchMedia('(prefers-reduced-motion: reduce)').matches,
     fine: window.matchMedia('(pointer: fine)').matches,
     webgl: detectWebGL(),
-    mobile: window.innerWidth < 768,
+    ...size(),
   }));
 
   useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
     const onMotion = () => setEnv((e) => ({ ...e, reduced: mq.matches }));
-    const onResize = () => setEnv((e) => (e.mobile === window.innerWidth < 768 ? e : { ...e, mobile: window.innerWidth < 768 }));
+    const onResize = () =>
+      setEnv((e) => {
+        const s = size();
+        return e.mobile === s.mobile && e.compact === s.compact ? e : { ...e, ...s };
+      });
     mq.addEventListener('change', onMotion);
     window.addEventListener('resize', onResize);
     return () => {
