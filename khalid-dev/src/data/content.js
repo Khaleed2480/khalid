@@ -159,7 +159,7 @@ export const featured = {
   accent: '#34d399', // placeholder
   image: '/screenshots/finora.png', // put the file in public/screenshots/
   gallery: [], // optional extra screenshots, e.g. ['/screenshots/finora-2.png']
-  live: '', // paste the real deployment URL (https://...) here
+  live: 'https://finora-phi-pink.vercel.app', // paste the real deployment URL (https://...) here
   github: 'https://github.com/Khaleed2480/Finorall',
   features: [
     'User authentication and account management',
