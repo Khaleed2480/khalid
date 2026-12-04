@@ -14,6 +14,7 @@ import Skills from './components/Skills';
 import Experience from './components/Experience';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import Finora from './components/Finora';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -106,6 +107,7 @@ export default function App() {
       <main id="main" tabIndex={-1}>
         <Hero ready={introDone} env={env} onNavigate={navigate} />
         <About env={env} />
+        <Finora env={env} />
         <Projects env={env} scrollToY={scrollToY} />
         <Skills env={env} />
         <Experience env={env} />

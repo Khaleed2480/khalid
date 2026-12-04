@@ -145,3 +145,50 @@ export const about = {
 export const contact = {
   formEndpoint: '', // e.g. 'https://formspree.io/f/xxxxxxx'
 };
+
+// ---------- Featured project (has its own section, separate from `projects`) ----------
+export const featured = {
+  id: 'finora',
+  name: 'FINORA',
+  category: 'Personal Finance Management Platform',
+  summary: [
+    'FINORA is an Africa-focused personal finance management platform designed to help individuals organize, monitor, and understand their finances in one place.',
+    'It helps users manage their financial activities through a clean and intuitive interface, making personal finance tracking more organized and accessible.',
+  ],
+  tint: '#0b1f1a', // placeholder: replace with FINORA's real brand colour
+  accent: '#34d399', // placeholder
+  image: '/screenshots/finora.png', // put the file in public/screenshots/
+  gallery: [], // optional extra screenshots, e.g. ['/screenshots/finora-2.png']
+  live: '', // paste the real deployment URL (https://...) here
+  github: 'https://github.com/Khaleed2480/Finorall',
+  features: [
+    'User authentication and account management',
+    'Three-step onboarding',
+    'Financial dashboard',
+    'Multiple account management',
+    'Income and expense tracking',
+    'Budget creation and monitoring',
+    'Savings goals and progress tracking',
+    'Secure transfers between personal accounts',
+    'Bill management',
+    'Notifications',
+    'Financial analytics and visual reports',
+    'User profile and settings',
+  ],
+  stack: [
+    'React 19', 'TypeScript', 'Vite', 'Tailwind CSS', 'Supabase', 'PostgreSQL',
+    'Zustand', 'React Router', 'React Hook Form', 'Zod', 'Recharts', 'Lucide React',
+  ],
+  tools: [
+    { name: 'Kiro', note: 'AI-assisted development, project planning, debugging and implementation' },
+    { name: 'VS Code / Kiro environment' },
+    { name: 'Git and GitHub' },
+    { name: 'Supabase Dashboard' },
+    { name: 'Vercel', note: 'deployment' },
+  ],
+  role: 'Frontend Developer and solo project developer.',
+  roleText:
+    'I worked on the user interface, application structure, responsive layouts, authentication flows, application features, and integration with Supabase. I also worked with database-backed features, authentication, Row Level Security, and secure transfer operations.',
+  learned:
+    'Building FINORA helped me improve my React and TypeScript skills while gaining practical experience with Supabase, authentication, database integration, application state management, and building a complete web application.',
+};
